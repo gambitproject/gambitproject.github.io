@@ -67,8 +67,6 @@ params:
   navbar:
     # - title: Research
     #   url: /research/
-    # - title: 🚀 Google Summer of Code 🚀 
-    #   url: /gsoc_2026/
     - title: Team
       url: /team/
     - title: Install
